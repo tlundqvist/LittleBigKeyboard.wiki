@@ -23,10 +23,10 @@ Features:
 ## INSTALLING
 
 1. Download and install the package from Android market or compile and
-   install yourself.
+   install yourself. Market: https://market.android.com/details?id=org.tlundqvist.littlebigkeyboard.
 
 2. Enable the new input method in "Settings", "Locale & text"
-   (Swedish: "Inställningar", "Nationella inställningar & text")
+   (Swedish: "Inställningar", "Nationella inställningar & text" / "Språkinställningar")
 
 3. Select the new input method by long pressing on any active input form
    (pops up a menu where you can select different input methods).
@@ -41,4 +41,5 @@ The original version was created by Thomas Lundqvist based on the
 example code (softkeyboard) included in the android development tools.
 The motivations were a lack of good big-key keyboards in the market and a
 wish to try out some new ideas (new type of input). The input technique is
-inspired by for example the Fat Fingers keyboard also found on the market.
+inspired by for example the Fat Fingers keyboard also found on the market but there
+are other keyboards that use a similar press-and-slide principle.
