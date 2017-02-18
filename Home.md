@@ -43,3 +43,7 @@ The motivations were a lack of good big-key keyboards in the market and a
 wish to try out some new ideas (new type of input). The input technique is
 inspired by for example the Fat Fingers keyboard also found on the market but there
 are other keyboards that use a similar press-and-slide principle.
+
+## Privacy policy
+
+This app does not collect or store any personal information. Keystrokes are not stored in any way. No data is sent over the network.
